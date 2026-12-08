@@ -121,3 +121,7 @@ export BSTINPUTS=.:$HOME/muveim/bibtex/::
 export BIBINPUTS=.:$HOME/muveim/bibtex/::
 export TEXINPUTS=".:~/latex/packages:"
 
+if [[ "$TERM" == "alacritty" ]]
+then
+ fish
+fi
